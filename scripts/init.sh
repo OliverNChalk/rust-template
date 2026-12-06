@@ -62,8 +62,8 @@ git -C "$REPO" archive --format=tar HEAD | tar -x -C "$DEST_ABS"
 # project.
 rm -f "$DEST_ABS/scripts/init.sh"
 
-# Rewrite both the hyphenated and underscored spellings.
-find "$DEST_ABS" -type f -exec sed -i \
+# Rewrite both the hyphenated and underscored spellings, skipping `.git`.
+find "$DEST_ABS" -path "$DEST_ABS/.git" -prune -o -type f -exec sed -i \
     -e "s/rust-template/$NAME/g" \
     -e "s/rust_template/$NAME_IDENT/g" \
     {} +
