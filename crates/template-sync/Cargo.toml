@@ -1,0 +1,21 @@
+[package]
+name = "template-sync"
+version.workspace = true
+edition.workspace = true
+readme.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+clap = { workspace = true, features = ["derive"] }
+oc-exit = { workspace = true }
+oc-log = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_yaml = { workspace = true }
+toolbox = { workspace = true, features = ["version"] }
+
+[build-dependencies]
+vergen-git2 = { workspace = true, features = ["cargo", "rustc"] }

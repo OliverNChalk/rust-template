@@ -1,25 +1,17 @@
 # Rust Template
 
-This repo contains a standard rust app template. It imports some opinionated
-libraries that you might not need, most notably `tokio` as an async runtime and
-`clap` to parse command-line arguments.
+This repo contains two standard rust app templates: `template-async` runs a
+`tokio` runtime on each thread, `template-sync` runs plain threads with no async
+runtime. Both import some opinionated libraries that you might not need, most
+notably `clap` to parse command-line arguments.
 
 ## Getting started
 
-```sh
-./scripts/init.sh ../my-service
-```
+Copy the repo, delete the template you do not need from `crates/`, and rename
+the other.
 
-This copies the tracked files into the target directory and renames the
-template to the project name (the basename of the path, or an optional second
-argument). The directory must be empty, though an existing `.git` is fine, so
-it can populate a repo you have already created or cloned.
-
-Creating the repo and the first commit is left to you:
-
-```sh
-cd ../my-service && git init && git add -A && git commit -m "chore: init"
-```
+`template-sync` needs Linux 6.18 with glibc 2.42, or macOS (the limits come from
+`oc-exit`).
 
 ## Development
 

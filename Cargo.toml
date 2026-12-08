@@ -51,6 +51,8 @@ clap_complete = "4.3.0"
 dotenvy = "0.15.7"
 futures = "0.3.31"
 metrics-nats-exporter = { git = "https://github.com/OliverNChalk/metrics-nats-exporter" }
+oc-exit.git = "https://github.com/OliverNChalk/oc"
+oc-log = { git = "https://github.com/OliverNChalk/oc" }
 serde = "1.0.226"
 serde_yaml = "0.9.34"
 tokio = "1.28.2"
