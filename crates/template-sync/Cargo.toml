@@ -13,9 +13,10 @@ workspace = true
 clap = { workspace = true, features = ["derive"] }
 oc-exit = { workspace = true }
 oc-log = { workspace = true }
+oc-version = { workspace = true }
 serde = { workspace = true, features = ["derive"] }
 serde_yaml = { workspace = true }
-toolbox = { workspace = true, features = ["version"] }
+toolbox = { workspace = true }
 
 [build-dependencies]
-vergen-git2 = { workspace = true, features = ["cargo", "rustc"] }
+oc-version = { workspace = true, features = ["build"] }

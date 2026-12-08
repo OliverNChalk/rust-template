@@ -22,7 +22,7 @@ fn main() -> std::process::ExitCode {
     oc_log::init(1024 * 1024);
 
     // Log build information (as soon as possible).
-    info!(version = toolbox::version_dynamic!(), "Build information");
+    info!(version = oc_version::version_dynamic!(), "Build information");
 
     // Setup standard panic handling.
     let default_panic = std::panic::take_hook();

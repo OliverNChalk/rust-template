@@ -6,7 +6,7 @@ mod worker_thread;
 fn main() -> std::thread::Result<()> {
     use clap::{CommandFactory, Parser};
     use control_thread::ControlThread;
-    use tracing::error;
+    use tracing::{error, info};
 
     // Parse .env if it exists (and before args in case args want to read
     // environment).
@@ -34,7 +34,7 @@ fn main() -> std::thread::Result<()> {
     let _log_guard = toolbox::tracing::setup_tracing("template-async", args.logs.as_deref());
 
     // Log build information (as soon as possible).
-    toolbox::log_build_info!();
+    info!(version = oc_version::version_dynamic!(), "Build information");
 
     // Setup standard panic handling.
     let default_panic = std::panic::take_hook();
