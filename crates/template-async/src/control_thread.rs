@@ -43,7 +43,7 @@ impl ControlThread {
                 metrics_nats_exporter::Config {
                     interval_min: Duration::from_millis(50),
                     interval_max: Duration::from_millis(1000),
-                    metric_prefix: Some(format!("metric.rust-template.{}", config.host)),
+                    metric_prefix: Some(format!("metric.template-async.{}", config.host)),
                 },
                 nats_client,
             )

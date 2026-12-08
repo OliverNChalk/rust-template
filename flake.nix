@@ -54,7 +54,7 @@
 
           commonArgs = {
             src = craneLib.cleanCargoSource ./.;
-            pname = "rust-template";
+            pname = "template-async";
             version = "0.0.0";
             strictDeps = true;
             dontStrip = true;
@@ -68,7 +68,7 @@
           # Build & cache deps across all packages.
           cargoArtifacts = craneLib.buildDepsOnly commonArgs;
 
-          rust-template = craneLib.buildPackage (
+          template-async = craneLib.buildPackage (
             commonArgs
             // {
               inherit cargoArtifacts;
@@ -78,8 +78,8 @@
         in
         {
           packages = {
-            inherit rust-template;
-            default = rust-template;
+            inherit template-async;
+            default = template-async;
           };
 
           checks = {

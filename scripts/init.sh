@@ -64,10 +64,10 @@ rm -f "$DEST_ABS/scripts/init.sh"
 
 # Rewrite both the hyphenated and underscored spellings, skipping `.git`.
 find "$DEST_ABS" -path "$DEST_ABS/.git" -prune -o -type f -exec sed -i \
-    -e "s/rust-template/$NAME/g" \
-    -e "s/rust_template/$NAME_IDENT/g" \
+    -e "s/template-async/$NAME/g" \
+    -e "s/template_async/$NAME_IDENT/g" \
     {} +
-mv "$DEST_ABS/crates/rust-template" "$DEST_ABS/crates/$NAME"
+mv "$DEST_ABS/crates/template-async" "$DEST_ABS/crates/$NAME"
 
 # The README documents the template itself; replace it with a minimal stub.
 cat >"$DEST_ABS/README.md" <<EOF

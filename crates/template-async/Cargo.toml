@@ -1,5 +1,5 @@
 [package]
-name = "rust-template"
+name = "template-async"
 version.workspace = true
 edition.workspace = true
 readme.workspace = true

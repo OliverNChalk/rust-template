@@ -23,7 +23,7 @@ fn main() -> std::thread::Result<()> {
         clap_complete::generate(
             shell,
             &mut crate::args::Args::command(),
-            "rust-template",
+            "template-async",
             &mut std::io::stdout(),
         );
 
@@ -31,7 +31,7 @@ fn main() -> std::thread::Result<()> {
     }
 
     // Setup tracing.
-    let _log_guard = toolbox::tracing::setup_tracing("rust-template", args.logs.as_deref());
+    let _log_guard = toolbox::tracing::setup_tracing("template-async", args.logs.as_deref());
 
     // Log build information (as soon as possible).
     toolbox::log_build_info!();

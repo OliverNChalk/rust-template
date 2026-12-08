@@ -1563,23 +1563,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "rust-template"
-version = "0.1.0"
-dependencies = [
- "clap",
- "clap_complete",
- "dotenvy",
- "futures",
- "metrics-nats-exporter",
- "serde",
- "serde_yaml",
- "tokio",
- "toolbox",
- "tracing",
- "vergen-git2",
-]
-
-[[package]]
 name = "rustc-demangle"
 version = "0.1.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1928,6 +1911,23 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn",
+]
+
+[[package]]
+name = "template-async"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "clap_complete",
+ "dotenvy",
+ "futures",
+ "metrics-nats-exporter",
+ "serde",
+ "serde_yaml",
+ "tokio",
+ "toolbox",
+ "tracing",
+ "vergen-git2",
 ]
 
 [[package]]
