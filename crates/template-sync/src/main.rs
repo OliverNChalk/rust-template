@@ -34,7 +34,7 @@ fn main() -> std::process::ExitCode {
 
     // Parse config.
     let config: crate::config::Config =
-        serde_yaml::from_slice(&toolbox::fs::must_read(&args.config)).unwrap();
+        serde_yaml::from_slice(&oc_utils::fs::must_read(&args.config)).unwrap();
     info!(host = config.host, "Config loaded");
 
     // Setup app threads.

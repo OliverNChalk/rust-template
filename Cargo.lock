@@ -1263,6 +1263,11 @@ dependencies = [
 ]
 
 [[package]]
+name = "oc-utils"
+version = "0.1.0"
+source = "git+https://github.com/OliverNChalk/oc#592871ef02906bb05405300a6b851bbccbab5cf2"
+
+[[package]]
 name = "oc-version"
 version = "0.1.0"
 source = "git+https://github.com/OliverNChalk/oc#592871ef02906bb05405300a6b851bbccbab5cf2"
@@ -1996,6 +2001,7 @@ dependencies = [
  "dotenvy",
  "futures",
  "metrics-nats-exporter",
+ "oc-utils",
  "oc-version",
  "serde",
  "serde_yaml",
@@ -2011,10 +2017,10 @@ dependencies = [
  "clap",
  "oc-exit",
  "oc-log",
+ "oc-utils",
  "oc-version",
  "serde",
  "serde_yaml",
- "toolbox",
 ]
 
 [[package]]

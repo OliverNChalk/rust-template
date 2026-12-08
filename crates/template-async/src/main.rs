@@ -45,7 +45,7 @@ fn main() -> std::thread::Result<()> {
     }));
 
     // Parse config.
-    let config = serde_yaml::from_slice(&toolbox::fs::must_read(&args.config)).unwrap();
+    let config = serde_yaml::from_slice(&oc_utils::fs::must_read(&args.config)).unwrap();
 
     // Start server.
     ControlThread::run_in_place(config)
